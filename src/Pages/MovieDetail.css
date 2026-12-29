@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.detail-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:40px;
+    min-height: 80vh;
+    padding:24px 40px;
+    background-color: #141414;
+    color:#ffffff;
+    font-family: sans-serif;
+    width:100%;
+
+}
+.detail-content{
+    flex:0 0 340px;
+    max-width: 100%;
+    border-radius: 14px;
+    border:2px solid rgba(255,255,255,0.5);
+    overflow: hidden;
+    border-color:white;
+   
+
+}
+.detail-container img{
+    display: block;
+    width: 100%;
+    height:auto;
+    object-fit:cover;
+}
+.detail-info{
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap:14px;
+     
+}
+.detail-info h1{
+    font-size:2.2rem;
+    line-height: 1.2;
+}
+.tagline{
+    font-style:italic;
+    color:#b3b3b3;
+    font-size:1.05rem
+}
+.detail-info p{
+    font-size:1rem;
+    line-height:1.6;
+    color:#e5e5e5;
+}
+.overview{
+    margin-top:4px;
+    color:#cccccc;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    gap:15px;
+    margin-top:15px;
+    flex-wrap: wrap;
+}
+.btn-watch,.btn-back{
+    padding:11px 22px;
+    font-size:0.98rem;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+    transition:background-color 0.2s ease,border-color 0.3s ease,transform 0.3s ease;
+}
+.btn-watch{
+    background-color: #e50914;
+    color:#ffffff;
+    border:1.4px solid #e50915;
+}
+.btn-watch:hover{
+    background-color: #b20710;
+    border-color:#b20710;
+    transform: translateY(-2px);
+}
+.btn-back{
+    background-color: rgba(255,255,255,0.08);
+    color:#ffffff;
+    border:1.5px solid rgba(255,255,255,0.35);
+}
+.btn-back:hover{
+    background-color:rgba(255,255,255,0.18);
+    border-color:#ffffff;
+    transform: translateY(-2px);
+}
+.btn-watch:active,.btn-back:active{
+    transform: translateY(0);
+}
+
+@media (max-width: 768px){
+    .detail-container{
+        display: flex;
+        align-items: stretch;
+        flex-direction: column;
+    height:100%;
+    }.detail-content{
+        width:100%;
+        max-width:320px;
+        margin:0 auto;
+    }
+    .btn{
+      
+        flex-direction: column;
+    }
+   
+  
+
+}
